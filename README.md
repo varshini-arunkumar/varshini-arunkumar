@@ -67,7 +67,7 @@ experimentation, and continuous learning.
 
 ## 🤝 Connect With Me
 
-[LinkedIn]([YOUR_LINKEDIN_URL)](https://www.linkedin.com/in/varshini-arunkumar-b83087412/)
+[LinkedIn][YOUR_LINKEDIN_URL](https://www.linkedin.com/in/varshini-arunkumar-b83087412/)
 
 ---
 
